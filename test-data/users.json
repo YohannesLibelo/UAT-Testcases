@@ -1,0 +1,10 @@
+{
+  "validUser": {
+    "username": "fatima.abrahams@landbank.co.za",
+    "password": "123qwe"
+  },
+  "invalidUser": {
+    "username": "invaliduser",
+    "password": "wrongpassword"
+  }
+}
